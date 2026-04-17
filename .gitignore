@@ -1,0 +1,12 @@
+.env
+messages.db
+session.session
+session.session-journal
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
